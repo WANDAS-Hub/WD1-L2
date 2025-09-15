@@ -1,0 +1,129 @@
+<!--INDEX.HTML-->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta>
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="nav-link">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="login.html">LOGIN</a></li>
+                <li><a href="signup.html">SIGNUP</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div>
+        <div>
+        <h1>Welcome to My Website!</h1>
+        <img src="c:\Users\HP\Downloads\images (1).jfif">
+        <a href="signup.html"></a>
+    </div>
+</body>
+</html>
+
+<!--INDEX.LOGIN-->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta>
+  <title>Login</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <h2>Login</h2>
+  <input id="username" placeholder="paw@gmail.com">
+  <input id="password" type="password" placeholder="12345678910">
+  <button onclick="login()">Login</button>
+  <p><a href="signup.html">Sign up</a></p>
+
+  
+  <script src="../JS/file.js"></script>
+</body>
+</html>
+
+<!--SINGUP.HTML-->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <h2>Create Account</h2>
+  <input id="new-username" placeholder="New Username">
+  <input id="new-password" type="password" placeholder="New Password">
+  <button onclick="signup()">Sign Up</button>
+  <p>Already have an account? <a href="login.html">Login here</a></p>
+
+  <script src="../JS/file.js"></script>
+</body>
+</html>
+
+<!--CSS/STYLE.CSS-->
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    background-color: gray;
+    text-align: center;
+    box-shadow: 20px 20px 20px;
+    line-height: normal;
+    color: aqua;
+}
+
+.nav {
+    display:flex;
+    align-items: center;
+}
+
+.nav-link {
+   list-style: none;
+   display: flex;
+}
+
+.div-gallery {
+    text-align: 10px;
+    width: 30px;
+    height: auto;
+    display: flex;
+}
+
+div {
+  width:auto;
+  border: 10px solid blue;
+  padding: 10px;
+  margin: 20px;
+  text-align: center;
+}
+
+.header{
+    background:fixed;
+    color:aqua;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 10px 10px;
+}
+
+
+<!--JS/JS.FILE-->
+
+fucntion showWelcomeMessage(){
+    alert("Welcome to our Landing page!");
+}
+
+if (window.location.pathname.includes("index.ht")){
+    wimdow.onload= showWelcomeMessage;
+}
+
+
+<!--SRC/IMG-->
+
+<img src="("c:\Users\HP\Downloads\images.jfif") alt="Landing Baanner">
+<a href="signup.html"></a>
